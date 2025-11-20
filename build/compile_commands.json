@@ -1,0 +1,38 @@
+[
+{
+  "directory": "/Users/henriqueforlanimasini/Projects/kvstore/build",
+  "command": "/usr/bin/c++ -DENABLE_FAULT_INJECTION=1 -I/Users/henriqueforlanimasini/Projects/kvstore/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/kvstore.dir/src/storage/FileStorage.cpp.o -c /Users/henriqueforlanimasini/Projects/kvstore/src/storage/FileStorage.cpp",
+  "file": "/Users/henriqueforlanimasini/Projects/kvstore/src/storage/FileStorage.cpp",
+  "output": "CMakeFiles/kvstore.dir/src/storage/FileStorage.cpp.o"
+},
+{
+  "directory": "/Users/henriqueforlanimasini/Projects/kvstore/build",
+  "command": "/usr/bin/c++ -DENABLE_FAULT_INJECTION=1 -I/Users/henriqueforlanimasini/Projects/kvstore/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/kvstore.dir/src/core/KVStore.cpp.o -c /Users/henriqueforlanimasini/Projects/kvstore/src/core/KVStore.cpp",
+  "file": "/Users/henriqueforlanimasini/Projects/kvstore/src/core/KVStore.cpp",
+  "output": "CMakeFiles/kvstore.dir/src/core/KVStore.cpp.o"
+},
+{
+  "directory": "/Users/henriqueforlanimasini/Projects/kvstore/build",
+  "command": "/usr/bin/c++ -DENABLE_FAULT_INJECTION=1 -I/Users/henriqueforlanimasini/Projects/kvstore/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/kvstore.dir/src/util/FaultInjector.cpp.o -c /Users/henriqueforlanimasini/Projects/kvstore/src/util/FaultInjector.cpp",
+  "file": "/Users/henriqueforlanimasini/Projects/kvstore/src/util/FaultInjector.cpp",
+  "output": "CMakeFiles/kvstore.dir/src/util/FaultInjector.cpp.o"
+},
+{
+  "directory": "/Users/henriqueforlanimasini/Projects/kvstore/build",
+  "command": "/usr/bin/c++ -DENABLE_FAULT_INJECTION=1 -I/Users/henriqueforlanimasini/Projects/kvstore/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/kvstore_app.dir/src/main.cpp.o -c /Users/henriqueforlanimasini/Projects/kvstore/src/main.cpp",
+  "file": "/Users/henriqueforlanimasini/Projects/kvstore/src/main.cpp",
+  "output": "CMakeFiles/kvstore_app.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/henriqueforlanimasini/Projects/kvstore/build",
+  "command": "/usr/bin/c++ -DENABLE_FAULT_INJECTION=1 -I/Users/henriqueforlanimasini/Projects/kvstore/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/test_faults.dir/tests/test_faults.cpp.o -c /Users/henriqueforlanimasini/Projects/kvstore/tests/test_faults.cpp",
+  "file": "/Users/henriqueforlanimasini/Projects/kvstore/tests/test_faults.cpp",
+  "output": "CMakeFiles/test_faults.dir/tests/test_faults.cpp.o"
+},
+{
+  "directory": "/Users/henriqueforlanimasini/Projects/kvstore/build",
+  "command": "/usr/bin/c++ -DENABLE_FAULT_INJECTION=1 -I/Users/henriqueforlanimasini/Projects/kvstore/src -isystem /Users/henriqueforlanimasini/Projects/kvstore/build/_deps/googletest-src/googletest/include -isystem /Users/henriqueforlanimasini/Projects/kvstore/build/_deps/googletest-src/googletest -g -std=gnu++20 -arch arm64 -o CMakeFiles/kvstore_tests.dir/tests/kvstore_tests.cpp.o -c /Users/henriqueforlanimasini/Projects/kvstore/tests/kvstore_tests.cpp",
+  "file": "/Users/henriqueforlanimasini/Projects/kvstore/tests/kvstore_tests.cpp",
+  "output": "CMakeFiles/kvstore_tests.dir/tests/kvstore_tests.cpp.o"
+}
+]

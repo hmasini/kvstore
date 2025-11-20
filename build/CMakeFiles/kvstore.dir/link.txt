@@ -1,0 +1,2 @@
+/usr/bin/ar qc libkvstore.a CMakeFiles/kvstore.dir/src/storage/FileStorage.cpp.o CMakeFiles/kvstore.dir/src/core/KVStore.cpp.o CMakeFiles/kvstore.dir/src/util/FaultInjector.cpp.o
+/usr/bin/ranlib libkvstore.a

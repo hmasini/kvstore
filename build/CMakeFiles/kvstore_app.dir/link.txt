@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/kvstore_app.dir/src/main.cpp.o -o kvstore_app  libkvstore.a

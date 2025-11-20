@@ -1,0 +1,44 @@
+Start testing: Nov 20 22:25 CET
+----------------------------------------------------------
+1/1 Testing: KVStoreTests
+1/1 Test: KVStoreTests
+Command: "/Users/henriqueforlanimasini/Projects/kvstore/build/kvstore_tests"
+Directory: /Users/henriqueforlanimasini/Projects/kvstore/build
+"KVStoreTests" start time: Nov 20 22:25 CET
+Output:
+----------------------------------------------------------
+Running main() from /Users/henriqueforlanimasini/Projects/kvstore/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from KVStoreTest
+[ RUN      ] KVStoreTest.SetAndGet
+[       OK ] KVStoreTest.SetAndGet (0 ms)
+[ RUN      ] KVStoreTest.GetMissingKey
+[       OK ] KVStoreTest.GetMissingKey (0 ms)
+[ RUN      ] KVStoreTest.SaveAndLoad
+[       OK ] KVStoreTest.SaveAndLoad (0 ms)
+[ RUN      ] KVStoreTest.InjectKVSetFailure
+[       OK ] KVStoreTest.InjectKVSetFailure (0 ms)
+[ RUN      ] KVStoreTest.InjectFileSaveFailure
+unknown file: Failure
+C++ exception with description "KVException: error code 9999" thrown in the test body.
+
+[  FAILED  ] KVStoreTest.InjectFileSaveFailure (0 ms)
+[----------] 5 tests from KVStoreTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 4 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] KVStoreTest.InjectFileSaveFailure
+
+ 1 FAILED TEST
+<end of output>
+Test time =   0.23 sec
+----------------------------------------------------------
+Test Failed.
+"KVStoreTests" end time: Nov 20 22:25 CET
+"KVStoreTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 20 22:25 CET
